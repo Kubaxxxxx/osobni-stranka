@@ -156,6 +156,14 @@ td {
   text-align: left;
 }
 
+@media (max-width: 25em) {
+  th,
+  td {
+    padding: 0.45rem;
+    font-size: 0.9rem;
+  }
+}
+
 /* 1. zlom: Tablet (40em) */
 @media (min-width: 40em) {
   nav ul {
